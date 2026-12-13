@@ -1,0 +1,1 @@
+Список всех endpoints: POST /api/register, POST /api/login, GET /api/rooms, POST /api/bookings и т. д.
